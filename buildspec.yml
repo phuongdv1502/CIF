@@ -1,0 +1,37 @@
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+      - echo "Installing npm dependencies and jq..."
+      - apt install jq
+      - pip install --upgrade awscli
+      - echo "Logging in to Amazon ECR...."
+      - aws ecr get-login-password --region $AWS_REGION | docker login --username AWS --password-stdin $ECR_URI
+  build:
+    commands:
+      #- echo Get Parameters store
+      - cd CIFService.API
+      - aws ssm get-parameters --name $APP_SETTINGS --output json > appsettings.ssm.json
+      - jq '.Parameters[0].Value | fromjson' appsettings.ssm.json > appsettings.json
+      - rm appsettings.ssm.json
+      - cd ..
+      - echo Build started on `date`
+      - echo Building the Docker image...
+      - IMAGE_TAG=$(echo $CODEBUILD_RESOLVED_SOURCE_VERSION | cut -c 1-7)
+      - docker build --file ./$DOCKERFILE_PATH -t $ECR_REPO:$IMAGE_TAG .
+      - docker tag $ECR_REPO:$IMAGE_TAG $ECR_REPO:latest
+
+  post_build:
+    commands:
+      - echo Build completed on `date`
+      - echo Pushing the Docker image to ECR...
+      - docker push $ECR_REPO:$IMAGE_TAG
+      - docker push $ECR_REPO:latest
+      - echo Writing image definitions file...
+      - echo $ECS_CONTAINER_NAME
+      - printf '[{"name":"%s","imageUri":"%s"}]' $ECS_CONTAINER_NAME $ECR_REPO:$IMAGE_TAG > imagedefinitions.json
+      - cat imagedefinitions.json
+artifacts:
+    files: imagedefinitions.json
+

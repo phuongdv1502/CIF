@@ -1,0 +1,543 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CIFService.Entities</name>
+    </assembly>
+    <members>
+        <member name="T:CIFService.Entities.ResultBase">
+            <summary>
+            Base kết quả trả về
+            </summary>
+        </member>
+        <member name="P:CIFService.Entities.ResultBase.data">
+            <summary>
+            Dữ liệu trả về
+            </summary>
+        </member>
+        <member name="P:CIFService.Entities.ResultBase.error_code">
+            <summary>
+            Mã lỗi
+            </summary>
+        </member>
+        <member name="P:CIFService.Entities.ResultBase.error_message">
+            <summary>
+            Thông báo lỗi
+            </summary>
+        </member>
+        <member name="P:CIFService.Entities.ResultBase.error_detail">
+            <summary>
+            Chi tiết lỗi
+            </summary>
+        </member>
+        <member name="T:CIFService.Entities.Models.Request.BaseRequest">
+            <summary>Yêu cầu chung</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.BaseRequest.RequestId">
+            <summary>Mã yêu cầu : là duy nhất : yyyyMMddHHmmsstttXXX ( XXX là mã ngẫu nhiên) </summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.BaseRequest.CashierCode">
+            <summary>Mã nhân viên giao dịch</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.BaseRequest.RequestTime">
+            <summary>Thời gian thực hiện : yyyyMMddHHmmss</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.BaseRequest.LocationCode">
+            <summary>Điểm giao dịch</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.BaseRequest.ModuleCode">
+            <summary>Module tương tác: CIF</summary>
+        </member>
+        <member name="T:CIFService.Entities.Models.Request.CIFRequest">
+            <summary>Yêu cầu khai báo cif tổng thể</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.CIFRequest.profile">
+            <summary>Thông tin khách hàng và nhân thân</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.CIFRequest.files">
+            <summary>Thông tin về hồ sơ lưu trữ file</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.CIFRequest.banks">
+            <summary>Thông tin về ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.CIFRequest.companies">
+            <summary>Thông tin về công ty ( khách hàng công ty)</summary>
+        </member>
+        <member name="P:CIFService.Entities.Models.Request.CIFRequest.contacts">
+            <summary>Thông tin liên hệ</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.ID">
+            <summary>ID doanh nghiệp</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Name">
+            <summary>Tên doanh nghiệp</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.IdentityCode">
+            <summary>Mã số doanh nghiệp, số đăng ký dinh doanh</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.IdentityDate">
+            <summary>Ngày cấp số đăng ký</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.IdentityPlace">
+            <summary>Nơi cấp</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Address">
+            <summary>Địa chỉ doanh nghiệp</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Phone">
+            <summary>Số điện thoại</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Deputize">
+            <summary>Người đại diện</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Position">
+            <summary>Vị trí</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.CompanyBankID">
+            <summary>ID số tài khoản ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.BankName">
+            <summary>Tên ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Account">
+            <summary>Số tài khoản</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Created">
+            <summary>Ngày tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.CreatedBy">
+            <summary>Người tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Updated">
+            <summary>Ngày cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.UpdatedBy">
+            <summary>Người cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.Company.Status">
+            <summary>Tình trạng: 1: Sử dụng, 2: Không sử dụng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.ID">
+            <summary>ID tự tăng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.CustomerID">
+            <summary>ID Khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.BankID">
+            <summary>ID ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.BankBranch">
+            <summary>Chi nhánh</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.AccountName">
+            <summary>Chủ tài khoản</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.Account">
+            <summary>Số tài khoản</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.BankSMLID">
+            <summary>Mã ID Napas</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.AccountType">
+            <summary>Loại tài khoản: 0: THu chi hộ, 1: THu hộ, 2: Chi hộ</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.IsDefault">
+            <summary>Là tài khoản mặc định</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.Description">
+            <summary>Mô tả</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.Status">
+            <summary>Tình trạng: : Sử dụng, 0: Không sử dụng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.Created">
+            <summary>Ngày tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.CreatedBy">
+            <summary>Người tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.Updated">
+            <summary>Ngày cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerBank.UpdatedBy">
+            <summary>Người cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.ID">
+            <summary>ID liên hệ</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.CustomerID">
+            <summary>ID khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.ContactName">
+            <summary>Thông tin liên hệ</summary>
+            <sample> 0985222211 hoặc info@gmail.com</sample>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.ContactType">
+            <summary>Loại hình liên hệ: 1: Số điện thoại, 2: email</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.IsDefault">
+            <summary>Là thông tin mặc định</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.Description">
+            <summary>Mô tả</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.Status">
+            <summary>Tình trạng sử dụng : 1: Sử dụng, 0: Không sử dụng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.Created">
+            <summary>Ngày tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.CreatedBy">
+            <summary>Người tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.Updated">
+            <summary>Ngày cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerContact.UpdatedBy">
+            <summary>Người cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.ID">
+            <summary>ID File hồ sơ</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.CustomerID">
+            <summary>ID Khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.FileType">
+            <summary>Loại file</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Path">
+            <summary>Đường dẫn 1</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Path2">
+            <summary>Đường dẫn 2</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Description">
+            <summary>Mô tả</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Status">
+            <summary>Tình trạng: 1: Sử đụng 0: Không sử dụng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Created">
+            <summary>Ngày tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.CreatedBy">
+            <summary>Người tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.Updated">
+            <summary>Ngày cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerFile.UpdatedBy">
+            <summary>Người cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.ID">
+            <summary>ID khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CustomerID">
+            <summary>
+            Mã ID khách hàng ( không dùng)
+            </summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.SourceID">
+            <summary>Mã nguồn cung cấp</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.IDDate">
+            <summary>Ngày cấp CCCD</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.IDPlace">
+            <summary>Nơi cấp CCCD</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.IDImg">
+            <summary>Ảnh CCCD</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.OtherNote">
+            <summary>Mô tả khác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Rate">
+            <summary>Tỷ lệ/Hạng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Name">
+            <summary>Tên khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Birthday">
+            <summary>Ngày sinh</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Gender">
+            <summary>Giới tính</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Job">
+            <summary>Nghề nghiệp</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Email">
+            <summary>Hòm thư</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyName">
+            <summary>Tên công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyPhone">
+            <summary>Số điện thoại công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyAddress">
+            <summary>Địa chỉ công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Status">
+            <summary>Tình trạng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Created">
+            <summary>Thời gian tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CreatedBy">
+            <summary>Người tạo</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Updated">
+            <summary>Thời gian cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.UpdatedBy">
+            <summary>Người cập nhật</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.GPLXDate">
+            <summary>Ngày cấp GPLX</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.GPLXPlace">
+            <summary>Nơi cấp GPLX</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.PassportDate">
+            <summary>Ngày cấp hộ chiếu</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.PassportPlace">
+            <summary>Nơi cấp hộ chiếu</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CMNDDate">
+            <summary>Ngày cấp CMND</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CMNDPlace">
+            <summary>Nơi cấp CMND</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.OtherIDDate">
+            <summary>Ngày cấp giấy tờ khác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.OtherIDPlace">
+            <summary>Nơi cấp giấy tờ khác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.JobType">
+            <summary>Lĩnh vực công tác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.IsBlackList">
+            <summary>Là khách hàng không uy tín</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.LastActive">
+            <summary>Thời gian hoạt động cuối cùng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Otp">
+            <summary>Mã OTP</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.MobileDeviceIds">
+            <summary>Danh sách thiết bị di động</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.BankID">
+            <summary>ID ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.BankName">
+            <summary>Tên ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Account">
+            <summary>Số tài khoản ngân hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Phone">
+            <summary>Số điện thoại</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CMND">
+            <summary>Số CMND</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Address">
+            <summary>Địa chỉ</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CustomerINDX">
+            <summary>Tóm tắt keyword</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Passport">
+            <summary>Số hộ chiếu</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.IDNumber">
+            <summary>Số CCCD</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.HouseHoldAdress">
+            <summary>Địa chỉ hiện tại</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.GPLX">
+            <summary>Số giấy phép lái xe</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.OtherId">
+            <summary>Số giấy tờ khác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RegionID">
+            <summary>ID mã quận/ huyện</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.ParentID">
+            <summary>ID mã tỉnh/thành phố</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WardID">
+            <summary>ID phường/ xã</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Type">
+            <summary>Loại khách hàng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.FileType">
+            <summary>Kiểu ảnh</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Path">
+            <summary>Đường dẫn ảnh 1</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Path2">
+            <summary>Đường dẫn ảnh 2 </summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.POLCustomerID">
+            <summary>ID mã đơn online</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.InCome">
+            <summary>Thu nhập</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Married">
+            <summary>Tình trạng hôn nhân</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.LoanPriceAbout">
+            <summary>Số tiền vay</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.OtherLoanType">
+            <summary>Lại vay</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Child">
+            <summary>Số con</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.ShopID">
+            <summary>ID phòng giao dịch</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.HouseholdRegionID">
+            <summary>ID quận/huyện nơi ở thường trú</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.HouseholdAddress">
+            <summary>Nơi ở thường trú</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CurrentAddressRegionID">
+            <summary>ID  quận/huyện nơi ở hiện tại</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CurrentAddress">
+            <summary>Nơ ở hiện tại</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WorkType">
+            <summary>Loại hình công việc</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WorkCompanyName">
+            <summary>Tên công ty đang làm</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WorkCompanyPhone">
+            <summary>Số điện thoại công ty đang làm</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Salary">
+            <summary>Mức lương</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.SalaryType">
+            <summary>Loại lương</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.MarriedPhone">
+            <summary>Sos điện thoại vợ/chồng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.MarriedWork">
+            <summary>Nơ làm việc của vợ/chồng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesName1">
+            <summary>Tên người thân 1</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesPhone1">
+            <summary>Số điện thoại người thân</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesName2">
+            <summary>Tên người thân 2</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesPhone2">
+            <summary>Số điện thoại người thân 2</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.NeighborName1">
+            <summary>Tên hàng xóm 1</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.NeighborName2">
+            <summary>Tên hàng xóm 2</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.FriendName">
+            <summary>Tên bạn thân 1</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.FriendPhone">
+            <summary>Số điện thoại bạn thân</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WorkCompanyAddress">
+            <summary>Nơi làm việc</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.WorkTimeAtCompany">
+            <summary>Số thời gian làm việc</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Position">
+            <summary>Ví trí công tác</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesIdentityID">
+            <summary>Số giấy tờ người liên quan</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesIdentityDate">
+            <summary>Ngày cấp giấy tờ người liên quan</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.RelativesIdentityPlace">
+            <summary>Nơi cấp giấy tờ người liên quan</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.PayrollDate">
+            <summary>Ngày trả lương</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.SettlementDate">
+            <summary>Ngày sao kê</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.GracePeriod">
+            <summary>Kỳ ân hạn</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Customer_Score">
+            <summary>Điểm tín dụng</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyParentID">
+            <summary>ID tỉnh /thành phố công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyRegionID">
+            <summary>ID quận/huyện công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyWardID">
+            <summary>ID phường/xã công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.DocumentVerification">
+            <summary>Giấy tờ cấp phép/ chứng thực</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.LongLat">
+            <summary>Kinh độ/Vĩ độ nơi ở</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Range">
+            <summary>Khoảng cách so với PGD</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Reason">
+            <summary>Lý do không hoàn thành</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.FailType">
+            <summary>Loại lý do</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.Note">
+            <summary>Mô tả lý do</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.ReasonNote">
+            <summary>Mô tả chi tiết lý do</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CIFCODE">
+            <summary>Mã CIF</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CompanyID">
+            <summary>ID công ty</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.ClientType">
+            <summary>Loại khách hàng: Cá nhân/Doanh nghiệp/ Đầu tư</summary>
+        </member>
+        <member name="P:CIFService.Entities.CustomerProfile.CIFCODE2">
+            <summary>Chưa sử dụng</summary>
+        </member>
+    </members>
+</doc>

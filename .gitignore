@@ -1,0 +1,15 @@
+.vs/
+*.user
+CIFService.API/bin/
+CIFService.API/obj/
+CIFService.Business/bin/
+CIFService.Business/obj/
+CIFService.Common/bin/
+CIFService.Common/obj/
+CIFService.Entities/bin/Debug/netcoreapp3.1/CIFService.Entities.deps.json
+CIFService.Entities/bin/Debug/netcoreapp3.1/CIFService.Entities.dll
+CIFService.Entities/bin/Debug/netcoreapp3.1/CIFService.Entities.pdb
+CIFService.Entities/bin/Debug/netcoreapp3.1/CIFService.Entities.xml
+CIFService.Entities/obj/
+CIFService.Repositories/bin/
+CIFService.Repositories/obj/

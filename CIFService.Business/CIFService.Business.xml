@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CIFService.Business</name>
+    </assembly>
+    <members>
+        <member name="T:CIFService.Business.Middleware.ExceptionMiddleware">
+            <summary>
+            Lớp log exeption toàn bộ các request trong API
+            </summary>
+        </member>
+        <member name="M:CIFService.Business.Middleware.ExceptionMiddleware.#ctor(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.Extensions.Options.IOptions{CIFService.Common.AppSettings})">
+            <summary>
+            Khởi tạo
+            </summary>
+            <param name="next"></param>
+            <param name="appSettings"></param>
+        </member>
+        <member name="M:CIFService.Business.Middleware.ExceptionMiddleware.InvokeAsync(Microsoft.AspNetCore.Http.HttpContext)">
+            <summary>
+            Hàm được gọi xử lý trước, khi mỗi request đến API
+            </summary>
+            <param name="httpContext"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Business.IUnitOfWork.GetRepository``1">
+            <summary>
+            Gets the specified repository for the <typeparamref name="TEntity"/>.
+            </summary>
+            <param name="hasCustomRepository"><c>True</c> if providing custom repositry</param>
+            <typeparam name="TEntity">The type of the entity.</typeparam>
+            <returns>An instance of type inherited from <see cref="!:IRepository&lt;TEntity&gt;"/> interface.</returns>
+        </member>
+        <member name="M:CIFService.Business.IUnitOfWork.Complete">
+            <summary>
+            Saves all changes made in this context to the database.
+            </summary>
+            <returns>The number of state entries written to the database.</returns>
+        </member>
+        <member name="M:CIFService.Business.IUnitOfWork.FromSql``1(System.String,System.Object[])">
+            <summary>
+            Uses raw SQL queries to fetch the specified <typeparamref name="TEntity"/> data.
+            </summary>
+            <typeparam name="TEntity">The type of the entity.</typeparam>
+            <param name="sql">The raw SQL.</param>
+            <param name="parameters">The parameters.</param>
+            <returns>An <see cref="T:System.Linq.IQueryable`1"/> that contains elements that satisfy the condition specified by raw SQL.</returns>
+        </member>
+        <member name="P:CIFService.Business.UnitOfWork`1.DbContext">
+            <summary>
+            Gets the db context.
+            </summary>
+            <returns>The instance of type <typeparamref name="TContext"/>.</returns>
+        </member>
+        <member name="M:CIFService.Business.UnitOfWork`1.FromSql``1(System.String,System.Object[])">
+            <summary>
+            Uses raw SQL queries to fetch the specified <typeparamref name="TEntity" /> data.
+            </summary>
+            <typeparam name="TEntity">The type of the entity.</typeparam>
+            <param name="sql">The raw SQL.</param>
+            <param name="parameters">The parameters.</param>
+            <returns>An <see cref="T:System.Linq.IQueryable`1" /> that contains elements that satisfy the condition specified by raw SQL.</returns>
+        </member>
+        <member name="M:CIFService.Business.UnitOfWork`1.GetRepository``1">
+            <summary>
+            Gets the specified repository for the <typeparamref name="TEntity"/>.
+            </summary>
+            <param name="hasCustomRepository"><c>True</c> if providing custom repositry</param>
+            <typeparam name="TEntity">The type of the entity.</typeparam>
+            <returns>An instance of type inherited from <see cref="!:IRepository&lt;TEntity&gt;"/> interface.</returns>
+        </member>
+        <member name="M:CIFService.Business.UnitOfWork`1.Complete">
+            <summary>
+            Saves all changes made in this context to the database.
+            </summary>
+            <param name="ensureAutoHistory"><c>True</c> if save changes ensure auto record the change history.</param>
+            <returns>The number of state entries written to the database.</returns>
+        </member>
+        <member name="M:CIFService.Business.UnitOfWork`1.Dispose">
+            <summary>
+            Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+            </summary>
+        </member>
+        <member name="M:CIFService.Business.UnitOfWork`1.Dispose(System.Boolean)">
+            <summary>
+            Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+            </summary>
+            <param name="disposing">The disposing.</param>
+        </member>
+    </members>
+</doc>

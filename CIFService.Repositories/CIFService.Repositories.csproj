@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DocumentationFile>C:\E\Working\CIFService\4.SRC\CIFService.Repositories\CIFService.Repositories.xml</DocumentationFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DocumentationFile>C:\E\Working\CIFService\4.SRC\CIFService.Repositories\CIFService.Repositories.xml</DocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="IRepository\ItbltestRepository.cs" />
+    <Compile Remove="Repository\tbltest1Repository.cs" />
+    <Compile Remove="Repository\tbltestRepository.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EntityFramework" Version="6.4.4" />
+    <PackageReference Include="MySql.Data.EntityFramework" Version="8.0.23" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CIFService.Common\CIFService.Common.csproj" />
+    <ProjectReference Include="..\CIFService.Entities\CIFService.Entities.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="IRepository\" />
+  </ItemGroup>
+
+</Project>

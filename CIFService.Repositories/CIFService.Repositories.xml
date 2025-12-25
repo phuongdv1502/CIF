@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CIFService.Repositories</name>
+    </assembly>
+    <members>
+        <member name="M:CIFService.Repositories.GenericRepository`1.Find(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}}[])">
+            <summary>
+            Query get one object and include another tables relationship
+            </summary>
+            <param name="expression"></param>
+            <param name="includes"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.GenericRepository`1.QuerySqlProc(System.String,System.Object[])">
+            <summary>
+            Execute sql or store procedure
+            Ex: var result= _unitOfWork.SqlQuery("sp_Get @FromDateTime, @ToDateTime, @CountyId",
+                         new SqlParameter("FromDateTime", SqlDbType.DateTime) { Value = Request.FromDateTime },
+                         new SqlParameter("ToDateTime", SqlDbType.DateTime) { Value = Request.TripToDateTime },
+                         new SqlParameter("CountyId", SqlDbType.Int) { Value = Convert.ToInt32(Request.County) }
+            ).ToList();
+            </summary>
+            <param name="sql"></param>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.GenericRepository`1.ExecuteSql(System.String,System.Object[])">
+            <summary>
+            
+            </summary>
+            <param name="sql"></param>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.IGenericRepository`1.Query(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}})">
+            <summary>
+            Function use in the case Query have condition
+            </summary>
+            <param name="filter">Condition of query</param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.IGenericRepository`1.Find(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}}[])">
+            <summary>
+            Query get one object and include another tables relationship
+            </summary>
+            <param name="expression"></param>
+            <param name="includes"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.IGenericRepository`1.FindAll(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}},System.Linq.Expressions.Expression{System.Func{`0,System.Object}}[])">
+            <summary>
+            Query by condition and include multiple tables relationship
+            </summary>
+            <param name="expression"></param>
+            <param name="includes"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CIFService.Repositories.IRepositoryFactory.GetRepository``1">
+            <summary>
+            Gets the specified repository for the <typeparamref name="TEntity"/>.
+            </summary>
+            <param name="hasCustomRepository"><c>True</c> if providing custom repositry</param>
+            <typeparam name="TEntity">The type of the entity.</typeparam>
+            <returns>An instance of type inherited from <see cref="!:IRepository&lt;TEntity&gt;"/> interface.</returns>
+        </member>
+    </members>
+</doc>
